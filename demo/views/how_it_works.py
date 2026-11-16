@@ -1,6 +1,7 @@
 import streamlit as st
 
 from sagate_demo import components as C
+from sagate_demo import data as D
 from sagate_demo import explain as X
 from sagate_demo import flow as F
 
@@ -65,7 +66,7 @@ with tabs[1]:
                  "going somewhere less trusted is a warning sign. RESTRICTED data (passwords, reset links) never "
                  "leaves."},
         {"kicker": C.icon("menu_book") + "Handbook rules", "title": "Which rules apply?", "status": "info",
-         "body": "The 8 most relevant of our 48 written rules, found by retrieval (next tab)."},
+         "body": f"The 8 most relevant of our {len(D.handbook())} written rules, found by retrieval (next tab)."},
     ], two=True)
 
 with tabs[2]:

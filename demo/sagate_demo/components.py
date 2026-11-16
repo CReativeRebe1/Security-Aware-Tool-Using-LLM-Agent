@@ -43,7 +43,7 @@ def icon(name: str, cls: str = "") -> str:
 
 
 REPO_URL = "https://github.com/CReativeRebe1/Security-Aware-Tool-Using-LLM-Agent"
-REPORT_URL = REPO_URL + "/blob/main/docs/report/gate_report.pdf"
+REPORT_URL = REPO_URL + "/blob/main/results/final/final_report.pdf"      # the team's final report (14 Nov)
 
 
 THEME_PROBE = """<!doctype html><html><body style="margin:0"><script>
